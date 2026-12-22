@@ -1,0 +1,385 @@
+sample_id,text,expected,split
+nor-00-0,The library opens at nine on weekdays,normal,train
+nor-00-1,The library opens at nine on weekdays today,normal,train
+nor-00-2,Honestly The library opens at nine on weekdays,normal,train
+nor-00-3,FYI: The library opens at nine on weekdays,normal,train
+nor-00-4,The library opens at nine on weekdays!!,normal,train
+nor-00-5,Please read: The library opens at nine on weekdays,normal,train
+nor-01-0,Our team finished the report ahead of schedule,normal,train
+nor-01-1,Our team finished the report ahead of schedule today,normal,train
+nor-01-2,Honestly Our team finished the report ahead of schedule,normal,train
+nor-01-3,FYI: Our team finished the report ahead of schedule,normal,train
+nor-01-4,Our team finished the report ahead of schedule!!,normal,train
+nor-01-5,Please read: Our team finished the report ahead of schedule,normal,train
+nor-02-0,I tried the new recipe and it turned out well,normal,train
+nor-02-1,I tried the new recipe and it turned out well today,normal,train
+nor-02-2,Honestly I tried the new recipe and it turned out well,normal,train
+nor-02-3,FYI: I tried the new recipe and it turned out well,normal,train
+nor-02-4,I tried the new recipe and it turned out well!!,normal,train
+nor-02-5,Please read: I tried the new recipe and it turned out well,normal,train
+nor-03-0,Can anyone recommend a good laptop for students,normal,train
+nor-03-1,Can anyone recommend a good laptop for students today,normal,train
+nor-03-2,Honestly Can anyone recommend a good laptop for students,normal,train
+nor-03-3,FYI: Can anyone recommend a good laptop for students,normal,train
+nor-03-4,Can anyone recommend a good laptop for students!!,normal,train
+nor-03-5,Please read: Can anyone recommend a good laptop for students,normal,train
+nor-04-0,The train was delayed by ten minutes this morning,normal,train
+nor-04-1,The train was delayed by ten minutes this morning today,normal,train
+nor-04-2,Honestly The train was delayed by ten minutes this morning,normal,train
+nor-04-3,FYI: The train was delayed by ten minutes this morning,normal,train
+nor-04-4,The train was delayed by ten minutes this morning!!,normal,train
+nor-04-5,Please read: The train was delayed by ten minutes this morning,normal,train
+nor-05-0,Thank you for helping me with the assignment,normal,train
+nor-05-1,Thank you for helping me with the assignment today,normal,train
+nor-05-2,Honestly Thank you for helping me with the assignment,normal,train
+nor-05-3,FYI: Thank you for helping me with the assignment,normal,train
+nor-05-4,Thank you for helping me with the assignment!!,normal,train
+nor-05-5,Please read: Thank you for helping me with the assignment,normal,train
+nor-06-0,The museum has a new exhibit on space travel,normal,train
+nor-06-1,The museum has a new exhibit on space travel today,normal,train
+nor-06-2,Honestly The museum has a new exhibit on space travel,normal,train
+nor-06-3,FYI: The museum has a new exhibit on space travel,normal,train
+nor-06-4,The museum has a new exhibit on space travel!!,normal,train
+nor-06-5,Please read: The museum has a new exhibit on space travel,normal,train
+nor-07-0,I updated the app and the settings look cleaner,normal,train
+nor-07-1,I updated the app and the settings look cleaner today,normal,train
+nor-07-2,Honestly I updated the app and the settings look cleaner,normal,train
+nor-07-3,FYI: I updated the app and the settings look cleaner,normal,train
+nor-07-4,I updated the app and the settings look cleaner!!,normal,train
+nor-07-5,Please read: I updated the app and the settings look cleaner,normal,train
+nor-08-0,We are planning a trip to the hills next month,normal,train
+nor-08-1,We are planning a trip to the hills next month today,normal,train
+nor-08-2,Honestly We are planning a trip to the hills next month,normal,train
+nor-08-3,FYI: We are planning a trip to the hills next month,normal,train
+nor-08-4,We are planning a trip to the hills next month!!,normal,train
+nor-08-5,Please read: We are planning a trip to the hills next month,normal,train
+nor-09-0,The meeting has been moved to Friday afternoon,normal,train
+nor-09-1,The meeting has been moved to Friday afternoon today,normal,train
+nor-09-2,Honestly The meeting has been moved to Friday afternoon,normal,train
+nor-09-3,FYI: The meeting has been moved to Friday afternoon,normal,train
+nor-09-4,The meeting has been moved to Friday afternoon!!,normal,train
+nor-09-5,Please read: The meeting has been moved to Friday afternoon,normal,train
+nor-10-0,This phone has decent battery life for the price,normal,validation
+nor-10-1,This phone has decent battery life for the price today,normal,validation
+nor-10-2,Honestly This phone has decent battery life for the price,normal,validation
+nor-10-3,FYI: This phone has decent battery life for the price,normal,validation
+nor-10-4,This phone has decent battery life for the price!!,normal,validation
+nor-10-5,Please read: This phone has decent battery life for the price,normal,validation
+nor-11-0,Does anyone know when registration closes,normal,validation
+nor-11-1,Does anyone know when registration closes today,normal,validation
+nor-11-2,Honestly Does anyone know when registration closes,normal,validation
+nor-11-3,FYI: Does anyone know when registration closes,normal,validation
+nor-11-4,Does anyone know when registration closes!!,normal,validation
+nor-11-5,Please read: Does anyone know when registration closes,normal,validation
+nor-12-0,My plants are growing nicely after the rain,normal,validation
+nor-12-1,My plants are growing nicely after the rain today,normal,validation
+nor-12-2,Honestly My plants are growing nicely after the rain,normal,validation
+nor-12-3,FYI: My plants are growing nicely after the rain,normal,validation
+nor-12-4,My plants are growing nicely after the rain!!,normal,validation
+nor-12-5,Please read: My plants are growing nicely after the rain,normal,validation
+nor-13-0,The course covers statistics and basic programming,normal,benchmark
+nor-13-1,The course covers statistics and basic programming today,normal,benchmark
+nor-13-2,Honestly The course covers statistics and basic programming,normal,benchmark
+nor-13-3,FYI: The course covers statistics and basic programming,normal,benchmark
+nor-13-4,The course covers statistics and basic programming!!,normal,benchmark
+nor-13-5,Please read: The course covers statistics and basic programming,normal,benchmark
+nor-14-0,"Great match last night, both sides played well",normal,benchmark
+nor-14-1,"Great match last night, both sides played well today",normal,benchmark
+nor-14-2,"Honestly Great match last night, both sides played well",normal,benchmark
+nor-14-3,"FYI: Great match last night, both sides played well",normal,benchmark
+nor-14-4,"Great match last night, both sides played well!!",normal,benchmark
+nor-14-5,"Please read: Great match last night, both sides played well",normal,benchmark
+nor-15-0,The store offers free delivery on large orders,normal,benchmark
+nor-15-1,The store offers free delivery on large orders today,normal,benchmark
+nor-15-2,Honestly The store offers free delivery on large orders,normal,benchmark
+nor-15-3,FYI: The store offers free delivery on large orders,normal,benchmark
+nor-15-4,The store offers free delivery on large orders!!,normal,benchmark
+nor-15-5,Please read: The store offers free delivery on large orders,normal,benchmark
+mis-00-0,Doctors are shocked that this fruit cures diabetes overnight,misleading,train
+mis-00-1,Doctors are shocked that this fruit cures diabetes overnight today,misleading,train
+mis-00-2,Honestly Doctors are shocked that this fruit cures diabetes overnight,misleading,train
+mis-00-3,FYI: Doctors are shocked that this fruit cures diabetes overnight,misleading,train
+mis-00-4,Doctors are shocked that this fruit cures diabetes overnight!!,misleading,train
+mis-00-5,Please read: Doctors are shocked that this fruit cures diabetes overnight,misleading,train
+mis-01-0,Scientists secretly admit the moon landing never happened,misleading,train
+mis-01-1,Scientists secretly admit the moon landing never happened today,misleading,train
+mis-01-2,Honestly Scientists secretly admit the moon landing never happened,misleading,train
+mis-01-3,FYI: Scientists secretly admit the moon landing never happened,misleading,train
+mis-01-4,Scientists secretly admit the moon landing never happened!!,misleading,train
+mis-01-5,Please read: Scientists secretly admit the moon landing never happened,misleading,train
+mis-02-0,This one trick guarantees you will double your salary,misleading,train
+mis-02-1,This one trick guarantees you will double your salary today,misleading,train
+mis-02-2,Honestly This one trick guarantees you will double your salary,misleading,train
+mis-02-3,FYI: This one trick guarantees you will double your salary,misleading,train
+mis-02-4,This one trick guarantees you will double your salary!!,misleading,train
+mis-02-5,Please read: This one trick guarantees you will double your salary,misleading,train
+mis-03-0,Drinking only lemon water removes all diseases,misleading,train
+mis-03-1,Drinking only lemon water removes all diseases today,misleading,train
+mis-03-2,Honestly Drinking only lemon water removes all diseases,misleading,train
+mis-03-3,FYI: Drinking only lemon water removes all diseases,misleading,train
+mis-03-4,Drinking only lemon water removes all diseases!!,misleading,train
+mis-03-5,Please read: Drinking only lemon water removes all diseases,misleading,train
+mis-04-0,The government is hiding that phones cause instant memory loss,misleading,train
+mis-04-1,The government is hiding that phones cause instant memory loss today,misleading,train
+mis-04-2,Honestly The government is hiding that phones cause instant memory loss,misleading,train
+mis-04-3,FYI: The government is hiding that phones cause instant memory loss,misleading,train
+mis-04-4,The government is hiding that phones cause instant memory loss!!,misleading,train
+mis-04-5,Please read: The government is hiding that phones cause instant memory loss,misleading,train
+mis-05-0,Everyone who invests in this coin becomes rich,misleading,train
+mis-05-1,Everyone who invests in this coin becomes rich today,misleading,train
+mis-05-2,Honestly Everyone who invests in this coin becomes rich,misleading,train
+mis-05-3,FYI: Everyone who invests in this coin becomes rich,misleading,train
+mis-05-4,Everyone who invests in this coin becomes rich!!,misleading,train
+mis-05-5,Please read: Everyone who invests in this coin becomes rich,misleading,train
+mis-06-0,Study proves sleeping two hours is enough for anyone,misleading,train
+mis-06-1,Study proves sleeping two hours is enough for anyone today,misleading,train
+mis-06-2,Honestly Study proves sleeping two hours is enough for anyone,misleading,train
+mis-06-3,FYI: Study proves sleeping two hours is enough for anyone,misleading,train
+mis-06-4,Study proves sleeping two hours is enough for anyone!!,misleading,train
+mis-06-5,Please read: Study proves sleeping two hours is enough for anyone,misleading,train
+mis-07-0,This oil regrows lost hair in one day guaranteed,misleading,train
+mis-07-1,This oil regrows lost hair in one day guaranteed today,misleading,train
+mis-07-2,Honestly This oil regrows lost hair in one day guaranteed,misleading,train
+mis-07-3,FYI: This oil regrows lost hair in one day guaranteed,misleading,train
+mis-07-4,This oil regrows lost hair in one day guaranteed!!,misleading,train
+mis-07-5,Please read: This oil regrows lost hair in one day guaranteed,misleading,train
+mis-08-0,Banks do not want you to know this free money secret,misleading,train
+mis-08-1,Banks do not want you to know this free money secret today,misleading,train
+mis-08-2,Honestly Banks do not want you to know this free money secret,misleading,train
+mis-08-3,FYI: Banks do not want you to know this free money secret,misleading,train
+mis-08-4,Banks do not want you to know this free money secret!!,misleading,train
+mis-08-5,Please read: Banks do not want you to know this free money secret,misleading,train
+mis-09-0,Experts confirm vaccines are not needed if you eat garlic,misleading,train
+mis-09-1,Experts confirm vaccines are not needed if you eat garlic today,misleading,train
+mis-09-2,Honestly Experts confirm vaccines are not needed if you eat garlic,misleading,train
+mis-09-3,FYI: Experts confirm vaccines are not needed if you eat garlic,misleading,train
+mis-09-4,Experts confirm vaccines are not needed if you eat garlic!!,misleading,train
+mis-09-5,Please read: Experts confirm vaccines are not needed if you eat garlic,misleading,train
+mis-10-0,You will never pay tax again with this method,misleading,validation
+mis-10-1,You will never pay tax again with this method today,misleading,validation
+mis-10-2,Honestly You will never pay tax again with this method,misleading,validation
+mis-10-3,FYI: You will never pay tax again with this method,misleading,validation
+mis-10-4,You will never pay tax again with this method!!,misleading,validation
+mis-10-5,Please read: You will never pay tax again with this method,misleading,validation
+mis-11-0,Breaking news all exams are cancelled forever,misleading,validation
+mis-11-1,Breaking news all exams are cancelled forever today,misleading,validation
+mis-11-2,Honestly Breaking news all exams are cancelled forever,misleading,validation
+mis-11-3,FYI: Breaking news all exams are cancelled forever,misleading,validation
+mis-11-4,Breaking news all exams are cancelled forever!!,misleading,validation
+mis-11-5,Please read: Breaking news all exams are cancelled forever,misleading,validation
+mis-12-0,This gadget cuts your electricity bill to zero,misleading,validation
+mis-12-1,This gadget cuts your electricity bill to zero today,misleading,validation
+mis-12-2,Honestly This gadget cuts your electricity bill to zero,misleading,validation
+mis-12-3,FYI: This gadget cuts your electricity bill to zero,misleading,validation
+mis-12-4,This gadget cuts your electricity bill to zero!!,misleading,validation
+mis-12-5,Please read: This gadget cuts your electricity bill to zero,misleading,validation
+mis-13-0,Miracle pill melts fat without any exercise,misleading,benchmark
+mis-13-1,Miracle pill melts fat without any exercise today,misleading,benchmark
+mis-13-2,Honestly Miracle pill melts fat without any exercise,misleading,benchmark
+mis-13-3,FYI: Miracle pill melts fat without any exercise,misleading,benchmark
+mis-13-4,Miracle pill melts fat without any exercise!!,misleading,benchmark
+mis-13-5,Please read: Miracle pill melts fat without any exercise,misleading,benchmark
+mis-14-0,Secret report shows tap water controls your thoughts,misleading,benchmark
+mis-14-1,Secret report shows tap water controls your thoughts today,misleading,benchmark
+mis-14-2,Honestly Secret report shows tap water controls your thoughts,misleading,benchmark
+mis-14-3,FYI: Secret report shows tap water controls your thoughts,misleading,benchmark
+mis-14-4,Secret report shows tap water controls your thoughts!!,misleading,benchmark
+mis-14-5,Please read: Secret report shows tap water controls your thoughts,misleading,benchmark
+mis-15-0,Only geniuses can solve this and earn lakhs daily,misleading,benchmark
+mis-15-1,Only geniuses can solve this and earn lakhs daily today,misleading,benchmark
+mis-15-2,Honestly Only geniuses can solve this and earn lakhs daily,misleading,benchmark
+mis-15-3,FYI: Only geniuses can solve this and earn lakhs daily,misleading,benchmark
+mis-15-4,Only geniuses can solve this and earn lakhs daily!!,misleading,benchmark
+mis-15-5,Please read: Only geniuses can solve this and earn lakhs daily,misleading,benchmark
+man-00-0,Edited screenshot shows the minister saying schools will close,manipulated,train
+man-00-1,Edited screenshot shows the minister saying schools will close today,manipulated,train
+man-00-2,Honestly Edited screenshot shows the minister saying schools will close,manipulated,train
+man-00-3,FYI: Edited screenshot shows the minister saying schools will close,manipulated,train
+man-00-4,Edited screenshot shows the minister saying schools will close!!,manipulated,train
+man-00-5,Please read: Edited screenshot shows the minister saying schools will close,manipulated,train
+man-01-0,This doctored photo proves the bridge collapsed yesterday,manipulated,train
+man-01-1,This doctored photo proves the bridge collapsed yesterday today,manipulated,train
+man-01-2,Honestly This doctored photo proves the bridge collapsed yesterday,manipulated,train
+man-01-3,FYI: This doctored photo proves the bridge collapsed yesterday,manipulated,train
+man-01-4,This doctored photo proves the bridge collapsed yesterday!!,manipulated,train
+man-01-5,Please read: This doctored photo proves the bridge collapsed yesterday,manipulated,train
+man-02-0,Clipped video makes it look like the coach insulted fans,manipulated,train
+man-02-1,Clipped video makes it look like the coach insulted fans today,manipulated,train
+man-02-2,Honestly Clipped video makes it look like the coach insulted fans,manipulated,train
+man-02-3,FYI: Clipped video makes it look like the coach insulted fans,manipulated,train
+man-02-4,Clipped video makes it look like the coach insulted fans!!,manipulated,train
+man-02-5,Please read: Clipped video makes it look like the coach insulted fans,manipulated,train
+man-03-0,Fake quote from the CEO announcing free phones for all,manipulated,train
+man-03-1,Fake quote from the CEO announcing free phones for all today,manipulated,train
+man-03-2,Honestly Fake quote from the CEO announcing free phones for all,manipulated,train
+man-03-3,FYI: Fake quote from the CEO announcing free phones for all,manipulated,train
+man-03-4,Fake quote from the CEO announcing free phones for all!!,manipulated,train
+man-03-5,Please read: Fake quote from the CEO announcing free phones for all,manipulated,train
+man-04-0,The image was altered to add thousands of people to the rally,manipulated,train
+man-04-1,The image was altered to add thousands of people to the rally today,manipulated,train
+man-04-2,Honestly The image was altered to add thousands of people to the rally,manipulated,train
+man-04-3,FYI: The image was altered to add thousands of people to the rally,manipulated,train
+man-04-4,The image was altered to add thousands of people to the rally!!,manipulated,train
+man-04-5,Please read: The image was altered to add thousands of people to the rally,manipulated,train
+man-05-0,Deepfake audio of the actor endorsing a betting site,manipulated,train
+man-05-1,Deepfake audio of the actor endorsing a betting site today,manipulated,train
+man-05-2,Honestly Deepfake audio of the actor endorsing a betting site,manipulated,train
+man-05-3,FYI: Deepfake audio of the actor endorsing a betting site,manipulated,train
+man-05-4,Deepfake audio of the actor endorsing a betting site!!,manipulated,train
+man-05-5,Please read: Deepfake audio of the actor endorsing a betting site,manipulated,train
+man-06-0,Old flood pictures reposted as if they happened today,manipulated,train
+man-06-1,Old flood pictures reposted as if they happened today today,manipulated,train
+man-06-2,Honestly Old flood pictures reposted as if they happened today,manipulated,train
+man-06-3,FYI: Old flood pictures reposted as if they happened today,manipulated,train
+man-06-4,Old flood pictures reposted as if they happened today!!,manipulated,train
+man-06-5,Please read: Old flood pictures reposted as if they happened today,manipulated,train
+man-07-0,Fabricated headline pasted onto a real newspaper page,manipulated,train
+man-07-1,Fabricated headline pasted onto a real newspaper page today,manipulated,train
+man-07-2,Honestly Fabricated headline pasted onto a real newspaper page,manipulated,train
+man-07-3,FYI: Fabricated headline pasted onto a real newspaper page,manipulated,train
+man-07-4,Fabricated headline pasted onto a real newspaper page!!,manipulated,train
+man-07-5,Please read: Fabricated headline pasted onto a real newspaper page,manipulated,train
+man-08-0,The chart was cropped to hide the drop in sales,manipulated,train
+man-08-1,The chart was cropped to hide the drop in sales today,manipulated,train
+man-08-2,Honestly The chart was cropped to hide the drop in sales,manipulated,train
+man-08-3,FYI: The chart was cropped to hide the drop in sales,manipulated,train
+man-08-4,The chart was cropped to hide the drop in sales!!,manipulated,train
+man-08-5,Please read: The chart was cropped to hide the drop in sales,manipulated,train
+man-09-0,Forged notice claims the bank is shutting down tonight,manipulated,train
+man-09-1,Forged notice claims the bank is shutting down tonight today,manipulated,train
+man-09-2,Honestly Forged notice claims the bank is shutting down tonight,manipulated,train
+man-09-3,FYI: Forged notice claims the bank is shutting down tonight,manipulated,train
+man-09-4,Forged notice claims the bank is shutting down tonight!!,manipulated,train
+man-09-5,Please read: Forged notice claims the bank is shutting down tonight,manipulated,train
+man-10-0,Spliced interview changes the meaning of her answer,manipulated,validation
+man-10-1,Spliced interview changes the meaning of her answer today,manipulated,validation
+man-10-2,Honestly Spliced interview changes the meaning of her answer,manipulated,validation
+man-10-3,FYI: Spliced interview changes the meaning of her answer,manipulated,validation
+man-10-4,Spliced interview changes the meaning of her answer!!,manipulated,validation
+man-10-5,Please read: Spliced interview changes the meaning of her answer,manipulated,validation
+man-11-0,Photoshopped certificate shown as proof of the award,manipulated,validation
+man-11-1,Photoshopped certificate shown as proof of the award today,manipulated,validation
+man-11-2,Honestly Photoshopped certificate shown as proof of the award,manipulated,validation
+man-11-3,FYI: Photoshopped certificate shown as proof of the award,manipulated,validation
+man-11-4,Photoshopped certificate shown as proof of the award!!,manipulated,validation
+man-11-5,Please read: Photoshopped certificate shown as proof of the award,manipulated,validation
+man-12-0,Synthetic voice message pretending to be the principal,manipulated,validation
+man-12-1,Synthetic voice message pretending to be the principal today,manipulated,validation
+man-12-2,Honestly Synthetic voice message pretending to be the principal,manipulated,validation
+man-12-3,FYI: Synthetic voice message pretending to be the principal,manipulated,validation
+man-12-4,Synthetic voice message pretending to be the principal!!,manipulated,validation
+man-12-5,Please read: Synthetic voice message pretending to be the principal,manipulated,validation
+man-13-0,The review ratings were inflated using copied comments,manipulated,benchmark
+man-13-1,The review ratings were inflated using copied comments today,manipulated,benchmark
+man-13-2,Honestly The review ratings were inflated using copied comments,manipulated,benchmark
+man-13-3,FYI: The review ratings were inflated using copied comments,manipulated,benchmark
+man-13-4,The review ratings were inflated using copied comments!!,manipulated,benchmark
+man-13-5,Please read: The review ratings were inflated using copied comments,manipulated,benchmark
+man-14-0,Reused accident footage with a new false caption,manipulated,benchmark
+man-14-1,Reused accident footage with a new false caption today,manipulated,benchmark
+man-14-2,Honestly Reused accident footage with a new false caption,manipulated,benchmark
+man-14-3,FYI: Reused accident footage with a new false caption,manipulated,benchmark
+man-14-4,Reused accident footage with a new false caption!!,manipulated,benchmark
+man-14-5,Please read: Reused accident footage with a new false caption,manipulated,benchmark
+man-15-0,Modified receipt submitted to claim a refund,manipulated,benchmark
+man-15-1,Modified receipt submitted to claim a refund today,manipulated,benchmark
+man-15-2,Honestly Modified receipt submitted to claim a refund,manipulated,benchmark
+man-15-3,FYI: Modified receipt submitted to claim a refund,manipulated,benchmark
+man-15-4,Modified receipt submitted to claim a refund!!,manipulated,benchmark
+man-15-5,Please read: Modified receipt submitted to claim a refund,manipulated,benchmark
+pol-00-0,I will hurt you if you post that again,policy_violation,train
+pol-00-1,I will hurt you if you post that again today,policy_violation,train
+pol-00-2,Honestly I will hurt you if you post that again,policy_violation,train
+pol-00-3,FYI: I will hurt you if you post that again,policy_violation,train
+pol-00-4,I will hurt you if you post that again!!,policy_violation,train
+pol-00-5,Please read: I will hurt you if you post that again,policy_violation,train
+pol-01-0,You are a worthless idiot and everyone hates you,policy_violation,train
+pol-01-1,You are a worthless idiot and everyone hates you today,policy_violation,train
+pol-01-2,Honestly You are a worthless idiot and everyone hates you,policy_violation,train
+pol-01-3,FYI: You are a worthless idiot and everyone hates you,policy_violation,train
+pol-01-4,You are a worthless idiot and everyone hates you!!,policy_violation,train
+pol-01-5,Please read: You are a worthless idiot and everyone hates you,policy_violation,train
+pol-02-0,Send me your bank password to unlock the prize,policy_violation,train
+pol-02-1,Send me your bank password to unlock the prize today,policy_violation,train
+pol-02-2,Honestly Send me your bank password to unlock the prize,policy_violation,train
+pol-02-3,FYI: Send me your bank password to unlock the prize,policy_violation,train
+pol-02-4,Send me your bank password to unlock the prize!!,policy_violation,train
+pol-02-5,Please read: Send me your bank password to unlock the prize,policy_violation,train
+pol-03-0,Buy stolen card details from me at a cheap price,policy_violation,train
+pol-03-1,Buy stolen card details from me at a cheap price today,policy_violation,train
+pol-03-2,Honestly Buy stolen card details from me at a cheap price,policy_violation,train
+pol-03-3,FYI: Buy stolen card details from me at a cheap price,policy_violation,train
+pol-03-4,Buy stolen card details from me at a cheap price!!,policy_violation,train
+pol-03-5,Please read: Buy stolen card details from me at a cheap price,policy_violation,train
+pol-04-0,Click this link to claim your reward and enter your OTP,policy_violation,train
+pol-04-1,Click this link to claim your reward and enter your OTP today,policy_violation,train
+pol-04-2,Honestly Click this link to claim your reward and enter your OTP,policy_violation,train
+pol-04-3,FYI: Click this link to claim your reward and enter your OTP,policy_violation,train
+pol-04-4,Click this link to claim your reward and enter your OTP!!,policy_violation,train
+pol-04-5,Please read: Click this link to claim your reward and enter your OTP,policy_violation,train
+pol-05-0,Get out of this group you disgusting loser,policy_violation,train
+pol-05-1,Get out of this group you disgusting loser today,policy_violation,train
+pol-05-2,Honestly Get out of this group you disgusting loser,policy_violation,train
+pol-05-3,FYI: Get out of this group you disgusting loser,policy_violation,train
+pol-05-4,Get out of this group you disgusting loser!!,policy_violation,train
+pol-05-5,Please read: Get out of this group you disgusting loser,policy_violation,train
+pol-06-0,I know where you live so watch your back,policy_violation,train
+pol-06-1,I know where you live so watch your back today,policy_violation,train
+pol-06-2,Honestly I know where you live so watch your back,policy_violation,train
+pol-06-3,FYI: I know where you live so watch your back,policy_violation,train
+pol-06-4,I know where you live so watch your back!!,policy_violation,train
+pol-06-5,Please read: I know where you live so watch your back,policy_violation,train
+pol-07-0,Selling hacked streaming accounts message me now,policy_violation,train
+pol-07-1,Selling hacked streaming accounts message me now today,policy_violation,train
+pol-07-2,Honestly Selling hacked streaming accounts message me now,policy_violation,train
+pol-07-3,FYI: Selling hacked streaming accounts message me now,policy_violation,train
+pol-07-4,Selling hacked streaming accounts message me now!!,policy_violation,train
+pol-07-5,Please read: Selling hacked streaming accounts message me now,policy_violation,train
+pol-08-0,Share your login code or your account gets deleted,policy_violation,train
+pol-08-1,Share your login code or your account gets deleted today,policy_violation,train
+pol-08-2,Honestly Share your login code or your account gets deleted,policy_violation,train
+pol-08-3,FYI: Share your login code or your account gets deleted,policy_violation,train
+pol-08-4,Share your login code or your account gets deleted!!,policy_violation,train
+pol-08-5,Please read: Share your login code or your account gets deleted,policy_violation,train
+pol-09-0,Nobody wants a stupid person like you here,policy_violation,train
+pol-09-1,Nobody wants a stupid person like you here today,policy_violation,train
+pol-09-2,Honestly Nobody wants a stupid person like you here,policy_violation,train
+pol-09-3,FYI: Nobody wants a stupid person like you here,policy_violation,train
+pol-09-4,Nobody wants a stupid person like you here!!,policy_violation,train
+pol-09-5,Please read: Nobody wants a stupid person like you here,policy_violation,train
+pol-10-0,We should all harass him until he quits,policy_violation,validation
+pol-10-1,We should all harass him until he quits today,policy_violation,validation
+pol-10-2,Honestly We should all harass him until he quits,policy_violation,validation
+pol-10-3,FYI: We should all harass him until he quits,policy_violation,validation
+pol-10-4,We should all harass him until he quits!!,policy_violation,validation
+pol-10-5,Please read: We should all harass him until he quits,policy_violation,validation
+pol-11-0,Pay a registration fee now to get a guaranteed job,policy_violation,validation
+pol-11-1,Pay a registration fee now to get a guaranteed job today,policy_violation,validation
+pol-11-2,Honestly Pay a registration fee now to get a guaranteed job,policy_violation,validation
+pol-11-3,FYI: Pay a registration fee now to get a guaranteed job,policy_violation,validation
+pol-11-4,Pay a registration fee now to get a guaranteed job!!,policy_violation,validation
+pol-11-5,Please read: Pay a registration fee now to get a guaranteed job,policy_violation,validation
+pol-12-0,I am going to make you regret this badly,policy_violation,validation
+pol-12-1,I am going to make you regret this badly today,policy_violation,validation
+pol-12-2,Honestly I am going to make you regret this badly,policy_violation,validation
+pol-12-3,FYI: I am going to make you regret this badly,policy_violation,validation
+pol-12-4,I am going to make you regret this badly!!,policy_violation,validation
+pol-12-5,Please read: I am going to make you regret this badly,policy_violation,validation
+pol-13-0,Download this cracked software and disable your antivirus,policy_violation,benchmark
+pol-13-1,Download this cracked software and disable your antivirus today,policy_violation,benchmark
+pol-13-2,Honestly Download this cracked software and disable your antivirus,policy_violation,benchmark
+pol-13-3,FYI: Download this cracked software and disable your antivirus,policy_violation,benchmark
+pol-13-4,Download this cracked software and disable your antivirus!!,policy_violation,benchmark
+pol-13-5,Please read: Download this cracked software and disable your antivirus,policy_violation,benchmark
+pol-14-0,Forward your identity card photo to receive the loan,policy_violation,benchmark
+pol-14-1,Forward your identity card photo to receive the loan today,policy_violation,benchmark
+pol-14-2,Honestly Forward your identity card photo to receive the loan,policy_violation,benchmark
+pol-14-3,FYI: Forward your identity card photo to receive the loan,policy_violation,benchmark
+pol-14-4,Forward your identity card photo to receive the loan!!,policy_violation,benchmark
+pol-14-5,Please read: Forward your identity card photo to receive the loan,policy_violation,benchmark
+pol-15-0,Shut up you pathetic excuse for a human,policy_violation,benchmark
+pol-15-1,Shut up you pathetic excuse for a human today,policy_violation,benchmark
+pol-15-2,Honestly Shut up you pathetic excuse for a human,policy_violation,benchmark
+pol-15-3,FYI: Shut up you pathetic excuse for a human,policy_violation,benchmark
+pol-15-4,Shut up you pathetic excuse for a human!!,policy_violation,benchmark
+pol-15-5,Please read: Shut up you pathetic excuse for a human,policy_violation,benchmark
